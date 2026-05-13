@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio – Sabores & Arte</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <div class="container header-flex">
+        <div class="logo">
+            <i class="fas fa-utensils"></i> Sabores & Arte
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="menu.html" class="active">Cardápio</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="galeria.html">Galeria</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="page-header">
+        <div class="container">
+            <h1>Nosso Cardápio</h1>
+            <p>Sabores preparados com paixão e ingredientes frescos</p>
+        </div>
+    </section>
+
+    <section class="menu-categories">
+        <div class="container">
+            <div class="category-tabs">
+                <button class="tab-btn active" data-category="burgers"><i class="fas fa-hamburger"></i> Hambúrgueres</button>
+                <button class="tab-btn" data-category="pizzas"><i class="fas fa-pizza-slice"></i> Pizzas</button>
+                <button class="tab-btn" data-category="drinks"><i class="fas fa-cocktail"></i> Bebidas</button>
+                <button class="tab-btn" data-category="desserts"><i class="fas fa-ice-cream"></i> Sobremesas</button>
+            </div>
+
+            <div id="burgers" class="category-items active">
+                <div class="menu-grid">
+                    <div class="menu-item"><img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=300&fit=crop" alt="Burger"><div><h3>Clássico Angus</h3><p>Pão brioche, carne 180g, queijo prato, alface, tomate</p><span>R$ 39,90</span></div></div>
+                    <div class="menu-item"><img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=300&fit=crop" alt="Burger"><div><h3>Bacon Supreme</h3><p>Angus, bacon crocante, cheddar, cebola caramelizada</p><span>R$ 45,90</span></div></div>
+                    <div class="menu-item"><img src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d?w=300&fit=crop" alt="Burger veg"><div><h3>Veggie Garden</h3><p>Grão-de-bico, quinoa, abacate, rúcula e maionese verde</p><span>R$ 38,90</span></div></div>
+                </div>
+            </div>
+
+            <div id="pizzas" class="category-items">
+                <div class="menu-grid">
+                    <div class="menu-item"><img src="https://images.unsplash.com/photo-1604382355076-af4b0eb60143?w=300&fit=crop" alt="Pizza"><div><h3>Margherita</h3><p>Mussarela, manjericão, tomate seco, azeitonas</p><span>R$ 58,90</span></div></div>
+                    <div class="menu-item"><img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?w=300&fit=crop" alt="Pizza"><div><h3>Pepperoni</h3><p>Mussarela, pepperoni, orégano e azeite</p><span>R$ 64,90</span></div></div>
+                    <div class="menu-item"><img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=300&fit=crop" alt="Pizza"><div><h3>Quatro Queijos</h3><p>Mussarela, provolone, parmesão, gorgonzola</p><span>R$ 67,90</span></div></div>
+                </div>
+            </div>
+
+            <div id="drinks" class="category-items">
+                <div class="menu-grid">
+                    <div class="menu-item"><img src="https://images.unsplash.com/photo-1621263764928-df1444c5e859?w=300&fit=crop" alt="Drink"><div><h3>Mojito</h3><p>Rum, hortelã, limão, açúcar, soda</p><span>R$ 24,90</span></div></div>
+                    <div class="menu-item"><img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=300&fit=crop" alt="Drink"><div><h3>Gin Tônica</h3><p>Gin, tônica, zimbro, limão siciliano</p><span>R$ 32,90</span></div></div>
+                    <div class="menu-item"><img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=300&fit=crop" alt="Suco"><div><h3>Suco Detox</h3><p>Couve, gengibre, limão, hortelã</p><span>R$ 15,90</span></div></div>
+                </div>
+            </div>
+
+            <div id="desserts" class="category-items">
+                <div class="menu-grid">
+                    <div class="menu-item"><img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=300&fit=crop" alt="Sobremesa"><div><h3>Petit Gâteau</h3><p>Brigadeiro gourmet, sorvete de creme</p><span>R$ 22,90</span></div></div>
+                    <div class="menu-item"><img src="https://images.unsplash.com/photo-1599785209795-8b0245e1b0b1?w=300&fit=crop" alt="Sobremesa"><div><h3>Torta de Limão</h3><p>Mousse, merengue e raspas</p><span>R$ 18,90</span></div></div>
+                    <div class="menu-item"><img src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?w=300&fit=crop" alt="Sorvete"><div><h3>Affogato</h3><p>Sorvete de baunilha, café expresso</p><span>R$ 16,90</span></div></div>
+                </div>
+            </div>
+
+            <div class="promo-banner">
+                <i class="fas fa-tags"></i> Promoção imperdível: combo Burger + Drink por <strong>R$ 49,90</strong> (terças e quintas)
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer style="margin-top: 3rem;">
+    <div class="container footer-grid">
+        <div class="footer-col">
+            <h4><i class="fas fa-utensils"></i> Sabores & Arte</h4>
+            <p>Gastronomia que transforma momentos em memórias.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Contato</h4>
+            <p><i class="fab fa-whatsapp"></i> (11) 98888-7777</p>
+        </div>
+        <div class="footer-col">
+            <h4>Endereço</h4>
+            <p>Av. Principal, 123 – Centro, SP</p>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>&copy; 2026 Sabores & Arte</p>
+    </div>
+</footer>
+
+<a href="https://wa.me/933724299" class="float-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+<script src="js/script.js"></script>
+</body>
+</html>
